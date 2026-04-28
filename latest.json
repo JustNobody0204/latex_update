@@ -1,0 +1,11 @@
+{
+  "version": "0.1.2",
+  "notes": "修复若干问题并优化更新流程",
+  "pub_date": "2026-04-28T12:00:00Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSOFJldDgvUFVuV2VKM0pkYUhTOU9CVUJ6ZHhpT2E5WldFaXMzLzFzYlpqVzhJZU9zNE15QUxJUFhleHo1Ty81NS9STHVSSFdRY2ZOMlZWMi94aEdhN1dQNUxxZUlpRUFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzc3MzM5MjUzCWZpbGU6bGF0ZXhfdGF1cmlfMC4xLjJfeDY0X2VuLVVTLm1zaQo1clpsWTFoVG5RQ2xEbVJhTGtoUlNxaG5uUmN5VVdlTlZDNUhXUjVUZVp0cGRSU2g2cy9zYTNxWHBRKzlFSGtwTzhXLzdBVnBjL2hvMXBsZlk4eElBZz09Cg==",
+      "url": "https://github.com/JustNobody0204/latex_update/releases/download/v0.1.2/latex_tauri_0.1.2_x64_en-US.msi"
+    }
+  }
+}
